@@ -123,20 +123,20 @@
             "untranslated" : 397
         },
         "et" : {
-            "file" : "bb06b2a7fcbc94f07ed4344168a770bed7b1bced.class",
-            "sha1" : "bb06b2a7fcbc94f07ed4344168a770bed7b1bced",
-            "size" : 76874,
-            "translated" : 0,
-            "fuzzy" : 125,
-            "untranslated" : 1289
+            "file" : "f3b09c101117bbe0d193c2195328bdb8d7a96d89.class",
+            "sha1" : "f3b09c101117bbe0d193c2195328bdb8d7a96d89",
+            "size" : 195810,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "eu" : {
-            "file" : "cca9154d4d1b9ae0edb2cbdef1f500f36071cae1.class",
-            "sha1" : "cca9154d4d1b9ae0edb2cbdef1f500f36071cae1",
-            "size" : 132,
-            "translated" : 1,
+            "file" : "c945890d72f56f1c4b411c159c0acdf0583d32e9.class",
+            "sha1" : "c945890d72f56f1c4b411c159c0acdf0583d32e9",
+            "size" : 205499,
+            "translated" : 1414,
             "fuzzy" : 0,
-            "untranslated" : 1413
+            "untranslated" : 0
         },
         "fa" : {
             "file" : "fa93db3bf18be8a3c0af231a10b9469151c0c497.class",
@@ -259,12 +259,12 @@
             "untranslated" : 1370
         },
         "kk" : {
-            "file" : "6b0997ddde94ea53de0bde858a9e6a39231480ef.class",
-            "sha1" : "6b0997ddde94ea53de0bde858a9e6a39231480ef",
-            "size" : 2118,
-            "translated" : 22,
-            "fuzzy" : 6,
-            "untranslated" : 1386
+            "file" : "58a1dc1045afafbabf2680fff8db5a4ef9c833c9.class",
+            "sha1" : "58a1dc1045afafbabf2680fff8db5a4ef9c833c9",
+            "size" : 197557,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "ko" : {
             "file" : "c4ba0928747456ddd3d694f9ba43a0a6679dbe59.class",
@@ -273,6 +273,14 @@
             "translated" : 1414,
             "fuzzy" : 0,
             "untranslated" : 0
+        },
+        "la" : {
+            "file" : "2ed6edd0ce1cf92bf894eb8ad708100d7cc4dcea.class",
+            "sha1" : "2ed6edd0ce1cf92bf894eb8ad708100d7cc4dcea",
+            "size" : 30,
+            "translated" : 0,
+            "fuzzy" : 0,
+            "untranslated" : 1414
         },
         "lb" : {
             "file" : "f470499fc9582cb2b2cc345fb2049561e39c2585.class",
@@ -299,12 +307,12 @@
             "untranslated" : 502
         },
         "mk" : {
-            "file" : "afba0e9e22f2fd31ca63bfd3326c399f81f451ba.class",
-            "sha1" : "afba0e9e22f2fd31ca63bfd3326c399f81f451ba",
-            "size" : 15916,
-            "translated" : 66,
-            "fuzzy" : 87,
-            "untranslated" : 1261
+            "file" : "71023e8612688768cf4a8779c4477c411551130f.class",
+            "sha1" : "71023e8612688768cf4a8779c4477c411551130f",
+            "size" : 204627,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "nb" : {
             "file" : "985116241a27c9011dc8c5e8579cf42492361e1e.class",
