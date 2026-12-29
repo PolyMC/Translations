@@ -2523,7 +2523,12 @@ Do you wish to proceed without any Java?
 
 You can change the Java version in the settings later.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Siz Java versiyasını seçməmisiniz və ya işləməyən bir versiya seçmisiniz.
+%1 Minecraft-ı işə sala bilməyəcək.
+Java olmadan davam etmək istəyirsiniz?
+
+Java versiyasını daha sonra parametrlərdən dəyişə bilərsiniz.
+</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/JavaSettingsWidget.cpp" line="270"/>
@@ -2632,7 +2637,7 @@ Zəhmət olmasa açaç?dakəlardan birini seçin v? ya Java icra faylı üçün 
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="120"/>
         <source>Which account would you like to use?</source>
-        <translation type="unfinished"></translation>
+        <translation>Hansı hesabdan istifadə etmək istəyirsiniz?</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="144"/>
