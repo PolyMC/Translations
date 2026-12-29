@@ -7,18 +7,18 @@
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="39"/>
         <source>&amp;Pastebin Service</source>
         <oldsource>Pastebin Service</oldsource>
-        <translation>&amp; பேச்ட்பின் பணி</translation>
+        <translation>பேச்ட்பின் பணி (&amp;P)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="45"/>
         <source>Paste Service &amp;Type</source>
         <oldsource>Paste Service Type</oldsource>
-        <translation>பணி &amp; வகை ஒட்டவும்</translation>
+        <translation>பணி வகை ஒட்டவும் (&amp;T)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="58"/>
         <source>Base &amp;URL</source>
-        <translation>அடிப்படை &amp; முகவரி</translation>
+        <translation>அடிப்படை முகவரி (&amp;U)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="78"/>
@@ -34,7 +34,7 @@
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="156"/>
         <source>&amp;Microsoft Authentication</source>
         <oldsource>Microsoft Authentication</oldsource>
-        <translation>&amp; நுண்மென் ஏற்பு</translation>
+        <translation>நுண்மென் ஏற்பு (&amp;M)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="162"/>
@@ -70,7 +70,7 @@
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="91"/>
         <source>Meta&amp;data Server</source>
-        <translation>மேவு &amp; தரவு சேவையகம்</translation>
+        <translation>மேவு தரவு சேவையகம் (&amp;d)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="97"/>
@@ -85,7 +85,7 @@
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="204"/>
         <source>&amp;CurseForge Core API</source>
-        <translation>&amp; CURSEFORGE வயிரம் பநிஇ</translation>
+        <translation>CURSEFORGE வயிரம் பநிஇ (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="210"/>
@@ -434,37 +434,37 @@
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="68"/>
         <source>Add &amp;Mojang</source>
         <oldsource>Add Mojang</oldsource>
-        <translation>சேர் &amp; மொசாங்</translation>
+        <translation>சேர் மொசாங் (&amp;M)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="73"/>
         <source>Remo&amp;ve</source>
         <oldsource>Remove</oldsource>
-        <translation>ரெமோ &amp; வெ</translation>
+        <translation>அக&amp;ற்று</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="78"/>
         <source>&amp;Set Default</source>
         <oldsource>Set Default</oldsource>
-        <translation>இயல்புநிலையை அமைக்கவும்</translation>
+        <translation>இயல்புநிலையை அமைக்கவும் (&amp;S)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="86"/>
         <source>&amp;No Default</source>
         <oldsource>No Default</oldsource>
-        <translation>இயல்புநிலை இல்லை</translation>
+        <translation>இயல்புநிலை இல்லை (&amp;N)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="91"/>
         <source>&amp;Upload Skin</source>
         <oldsource>Upload Skin</oldsource>
-        <translation>&amp; சருமத்தை பதிவேற்றவும்</translation>
+        <translation>சருமத்தை பதிவேற்றவும் (&amp;U)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="96"/>
         <source>&amp;Delete Skin</source>
         <oldsource>Delete Skin</oldsource>
-        <translation>&amp; சருமத்தை நீக்கு</translation>
+        <translation>சருமத்தை நீக்கு (&amp;D)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="99"/>
@@ -475,13 +475,13 @@
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="104"/>
         <source>&amp;Add Microsoft</source>
         <oldsource>Add Microsoft</oldsource>
-        <translation>&amp; மைக்ரோசாப்ட் சேர்க்கவும்</translation>
+        <translation>மைக்ரோசாப்ட் சேர்க்கவும் (&amp;A)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="114"/>
         <source>&amp;Refresh</source>
         <oldsource>Refresh</oldsource>
-        <translation>&amp; புதுப்பிக்கவும்</translation>
+        <translation>புதுப்பிக்கவும் (&amp;R)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="117"/>
@@ -540,7 +540,7 @@ Please update both your operating system and %1.</source>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="109"/>
         <source>Add &amp;Offline</source>
         <oldsource>Add Offline</oldsource>
-        <translation>சேர் &amp; இணைப்பில்லாத</translation>
+        <translation>சேர் இணைப்பில்லாத (&amp;O)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.cpp" line="194"/>
@@ -938,7 +938,7 @@ Please update both your operating system and %1.</source>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="90"/>
         <source>&amp;Group</source>
-        <translation>&amp; குழு</translation>
+        <translation>குழு (&amp;G)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/CopyInstanceDialog.ui" line="115"/>
@@ -978,25 +978,25 @@ Please update both your operating system and %1.</source>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="32"/>
         <source>&amp;Custom Commands</source>
         <oldsource>Cus&amp;tom Commands</oldsource>
-        <translation>&amp; தனிப்பயன் கட்டளைகள்</translation>
+        <translation>தனிப்பயன் கட்டளைகள் (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="44"/>
         <source>P&amp;ost-exit command:</source>
         <oldsource>Post-exit command:</oldsource>
-        <translation>பி &amp; ஆச்ட்-எக்சிட் கட்டளை:</translation>
+        <translation>வெளியேறிய பின் கட்டளை (&amp;O):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="57"/>
         <source>&amp;Pre-launch command:</source>
         <oldsource>Pre-launch command:</oldsource>
-        <translation>&amp; முன் வெளியீட்டு கட்டளை:</translation>
+        <translation>முன் வெளியீட்டு கட்டளை: (&amp;P)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="70"/>
         <source>&amp;Wrapper command:</source>
         <oldsource>Wrapper command:</oldsource>
-        <translation>&amp; ரேப்பர் கட்டளை:</translation>
+        <translation>ரேப்பர் கட்டளை: (&amp;W)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/CustomCommands.ui" line="86"/>
@@ -1145,7 +1145,7 @@ Please update both your operating system and %1.</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="96"/>
         <source>&amp;Add</source>
-        <translation>&amp; சேர்</translation>
+        <translation>சேர் (&amp;A)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="99"/>
@@ -1155,7 +1155,7 @@ Please update both your operating system and %1.</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="104"/>
         <source>&amp;Remove</source>
-        <translation>&amp; அகற்று</translation>
+        <translation>அகற்று (&amp;R)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="107"/>
@@ -1165,7 +1165,7 @@ Please update both your operating system and %1.</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="112"/>
         <source>&amp;Enable</source>
-        <translation>&amp; இயக்கு</translation>
+        <translation>இயக்கு (&amp;E)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="115"/>
@@ -1175,7 +1175,7 @@ Please update both your operating system and %1.</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="120"/>
         <source>&amp;Disable</source>
-        <translation>&amp; முடக்கு</translation>
+        <translation>முடக்கு (&amp;D)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="123"/>
@@ -1185,7 +1185,7 @@ Please update both your operating system and %1.</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="128"/>
         <source>View &amp;Configs</source>
-        <translation>பார்வை &amp; கட்டமைப்புகள்</translation>
+        <translation>பார்வை கட்டமைப்புகள் (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="131"/>
@@ -1195,12 +1195,12 @@ Please update both your operating system and %1.</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="136"/>
         <source>View &amp;Folder</source>
-        <translation>பார்வை &amp; கோப்புறை</translation>
+        <translation>பார்வை கோப்புறை (&amp;F)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="144"/>
         <source>&amp;Download</source>
-        <translation>&amp; பதிவிறக்கவும்</translation>
+        <translation>பதிவிறக்கவும் (&amp;D)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="147"/>
@@ -1210,7 +1210,7 @@ Please update both your operating system and %1.</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="155"/>
         <source>Check for &amp;Updates</source>
-        <translation>புதுப்பிப்புகளை சரிபார்க்கவும்</translation>
+        <translation>புதுப்பிப்புகளை சரிபார்க்கவும் (&amp;U)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ExternalResourcesPage.ui" line="158"/>
@@ -1248,7 +1248,7 @@ Please update both your operating system and %1.</source>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.ui" line="159"/>
         <source>&amp;Text Editor:</source>
         <oldsource>Text Editor:</oldsource>
-        <translation>உரை ஆசிரியர்:</translation>
+        <translation>உரை திருத்தி (&amp;T):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ExternalToolsPage.h" line="57"/>
@@ -1681,17 +1681,17 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.cpp" line="246"/>
         <source>Issues: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
-        <translation>சிக்கல்கள்: &lt;a href =%1&gt;%1 &lt;/a&gt;</translation>
+        <translation>சிக்கல்கள்: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.cpp" line="248"/>
         <source>Wiki: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
-        <translation>விக்கி: &lt;a href =%1&gt;%1 &lt;/a&gt;</translation>
+        <translation>விக்கி: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.cpp" line="250"/>
         <source>Source code: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
-        <translation>மூல குறியீடு: &lt;a href =%1&gt;%1 &lt;/a&gt;</translation>
+        <translation>மூல குறியீடு: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -1955,12 +1955,12 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/ui/widgets/InstanceCardWidget.ui" line="27"/>
         <source>&amp;Name:</source>
-        <translation>&amp; பெயர்:</translation>
+        <translation>பெயர் (&amp;N):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/InstanceCardWidget.ui" line="40"/>
         <source>&amp;Group:</source>
-        <translation>&amp; குழு:</translation>
+        <translation>குழு (&amp;G):</translation>
     </message>
 </context>
 <context>
@@ -2071,7 +2071,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/ui/pages/instance/InstanceSettingsPage.ui" line="55"/>
         <source>Java insta&amp;llation</source>
-        <translation>சாவா இன்ச்டா &amp; லேசன்</translation>
+        <translation>சாவா நிறுவல் (&amp;L)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/InstanceSettingsPage.ui" line="70"/>
@@ -2101,7 +2101,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/ui/pages/instance/InstanceSettingsPage.ui" line="107"/>
         <source>Memor&amp;y</source>
-        <translation>நினைவகம் &amp; மற்றும்</translation>
+        <translation>நினைவகம் (&amp;Y)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/InstanceSettingsPage.ui" line="119"/>
@@ -2136,7 +2136,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/ui/pages/instance/InstanceSettingsPage.ui" line="219"/>
         <source>Java argumen&amp;ts</source>
-        <translation>சாவா வாதங்கள்</translation>
+        <translation>சாவா மதிப்புருக்கள் (&amp;T)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/InstanceSettingsPage.ui" line="238"/>
@@ -2166,7 +2166,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/ui/pages/instance/InstanceSettingsPage.ui" line="319"/>
         <source>Conso&amp;le Settings</source>
-        <translation>கான்ச் &amp; அமைப்புகள்</translation>
+        <translation>பணியக அமைப்புகள் (&amp;L)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/InstanceSettingsPage.ui" line="331"/>
@@ -2419,13 +2419,13 @@ NOTE: Make sure you made a backup of your important instance data before updatin
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="73"/>
         <source>&amp;Minimum memory allocation:</source>
         <oldsource>Minimum memory allocation:</oldsource>
-        <translation>&amp; குறைந்தபட்ச நினைவக ஒதுக்கீடு:</translation>
+        <translation>குறைந்தபட்ச நினைவக ஒதுக்கீடு: (&amp;M)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="83"/>
         <source>Ma&amp;ximum memory allocation:</source>
         <oldsource>Maximum memory allocation:</oldsource>
-        <translation>மா &amp; சிமோ நினைவக ஒதுக்கீடு:</translation>
+        <translation>அதிகபட்ச நினைவக ஒதுக்கீடு (&amp;X):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="93"/>
@@ -2451,19 +2451,19 @@ NOTE: Make sure you made a backup of your important instance data before updatin
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="191"/>
         <source>&amp;Java path:</source>
         <oldsource>Java path:</oldsource>
-        <translation>&amp; சாவா பாதை:</translation>
+        <translation>சாவா பாதை: (&amp;J)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="162"/>
         <source>&amp;Auto-detect...</source>
         <oldsource>Auto-detect...</oldsource>
-        <translation>&amp; தானாக கண்டறிதல் ...</translation>
+        <translation>தானாக கண்டறிதல் ... (&amp;A)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="207"/>
         <source>&amp;Test</source>
         <oldsource>Test</oldsource>
-        <translation>&amp; சோதனை</translation>
+        <translation>சோதனை (&amp;T)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="256"/>
@@ -2473,7 +2473,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="259"/>
         <source>Skip Java &amp;Wizard</source>
-        <translation>சாவா &amp; வழிகாட்டி தவிர்க்கவும்</translation>
+        <translation>சாவா வழிகாட்டி தவிர்க்கவும் (&amp;W)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="246"/>
@@ -2484,7 +2484,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
         <location filename="src/launcher/ui/pages/global/JavaPage.ui" line="249"/>
         <source>&amp;Skip Java compatibility checks</source>
         <oldsource>Skip Java compatibility checks</oldsource>
-        <translation>&amp; சாவா பொருந்தக்கூடிய காசோலைகளைத் தவிர்க்கவும்</translation>
+        <translation>சாவா பொருந்தக்கூடிய காசோலைகளைத் தவிர்க்கவும் (&amp;S)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/JavaPage.cpp" line="137"/>
@@ -2595,7 +2595,7 @@ Please select one of the following or browse for a java executable.</oldsource>
     <message>
         <location filename="src/launcher/ui/widgets/LanguageSelectionWidget.cpp" line="55"/>
         <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
-        <translation>உங்கள் மொழியைப் பார்க்கவில்லையா அல்லது தகுதி மோசமாக உள்ளது? &lt;br/&gt; &lt;a href = &quot;%1&quot;&gt; மொழிபெயர்ப்புகளுக்கு எங்களுக்கு உதவுங்கள்! &lt;/a&gt;</translation>
+        <translation>உங்கள் மொழியைப் பார்க்கவில்லையா அல்லது தகுதி மோசமாக உள்ளது?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;மொழிபெயர்ப்புகளுக்கு எங்களுக்கு உதவுங்கள்!&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -2862,7 +2862,7 @@ You may have to fix your mods because the game is still logging to files and lik
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="64"/>
         <source>Up&amp;date Channel:</source>
-        <translation>அப் &amp; தேதி சேனல்:</translation>
+        <translation>அப் தேதி சேனல்: (&amp;d)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="81"/>
@@ -2877,17 +2877,17 @@ You may have to fix your mods because the game is still logging to files and lik
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="137"/>
         <source>I&amp;nstances:</source>
-        <translation>நான் &amp; nstances:</translation>
+        <translation>நிகழ்வுகள் (&amp;I):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="150"/>
         <source>&amp;Mods:</source>
-        <translation>&amp; மோட்ச்:</translation>
+        <translation>மோட்ச் (&amp;M):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="124"/>
         <source>&amp;Icons:</source>
-        <translation>&amp; சின்னங்கள்:</translation>
+        <translation>சின்னங்கள் (&amp;I):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="206"/>
@@ -2903,12 +2903,12 @@ You may have to fix your mods because the game is still logging to files and lik
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="221"/>
         <source>&amp;By last launched</source>
         <oldsource>By &amp;last launched</oldsource>
-        <translation>&amp; கடைசியாக தொடங்கப்பட்டது</translation>
+        <translation>கடைசியாக தொடங்கப்பட்டது (&amp;B)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="231"/>
         <source>By &amp;name</source>
-        <translation>வழங்கியவர் &amp; பெயர்</translation>
+        <translation>பெயரால் (&amp;N)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="244"/>
@@ -2918,7 +2918,7 @@ You may have to fix your mods because the game is still logging to files and lik
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="250"/>
         <source>&amp;Icons</source>
-        <translation>&amp; சின்னங்கள்</translation>
+        <translation>சின்னங்கள் (&amp;I)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="280"/>
@@ -2970,7 +2970,7 @@ You may have to fix your mods because the game is still logging to files and lik
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="318"/>
         <source>&amp;Colors</source>
         <oldsource>Colors</oldsource>
-        <translation>நிறங்கள்</translation>
+        <translation>நிறங்கள் (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="350"/>
@@ -2986,7 +2986,7 @@ You may have to fix your mods because the game is still logging to files and lik
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="359"/>
         <source>&amp;Replace toolbar with menubar</source>
         <oldsource>Replace toolbar with menubar</oldsource>
-        <translation>&amp; கருவிப்பட்டியை மெனுபருடன் மாற்றவும்</translation>
+        <translation>கருவிப்பட்டியை மெனுபருடன் மாற்றவும் (&amp;R)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="383"/>
@@ -3002,31 +3002,31 @@ You may have to fix your mods because the game is still logging to files and lik
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="395"/>
         <source>Show console while the game is &amp;running?</source>
         <oldsource>Show console while the game is running?</oldsource>
-        <translation>விளையாட்டு இயங்கும்போது கன்சோலைக் காட்டு?</translation>
+        <translation>விளையாட்டு இயங்கும்போது கன்சோலைக் காட்டு (&amp;R)?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="402"/>
         <source>&amp;Automatically close console when the game quits?</source>
         <oldsource>Automatically close console when the game quits?</oldsource>
-        <translation>விளையாட்டு வெளியேறும்போது தானாக கன்சோலை மூடு?</translation>
+        <translation>விளையாட்டு வெளியேறும்போது தானாக கன்சோலை மூடு (&amp;A)?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="409"/>
         <source>Show console when the game &amp;crashes?</source>
         <oldsource>Show console when the game crashes?</oldsource>
-        <translation>விளையாட்டு செயலிழக்கும்போது கன்சோலைக் காட்டு?</translation>
+        <translation>விளையாட்டு செயலிழக்கும்போது கன்சோலைக் காட்டு (&amp;C)?</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="419"/>
         <source>&amp;History limit</source>
         <oldsource>History limit</oldsource>
-        <translation>&amp; வரலாற்று வரம்பு</translation>
+        <translation>வரலாற்று வரம்பு (&amp;H)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="425"/>
         <source>&amp;Stop logging when log overflows</source>
         <oldsource>Stop logging when log overflows</oldsource>
-        <translation>உள்நுழைவதை நிறுத்துங்கள் பதிவு நிரம்பி வழிகிறது</translation>
+        <translation>பதிவு நிரம்பினால் பதிவு செய்வதை நிறுத்து (&amp;S)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="438"/>
@@ -3037,7 +3037,7 @@ You may have to fix your mods because the game is still logging to files and lik
         <location filename="src/launcher/ui/pages/global/LauncherPage.ui" line="466"/>
         <source>Console &amp;font</source>
         <oldsource>Console font</oldsource>
-        <translation>கன்சோல் &amp; எழுத்துரு</translation>
+        <translation>கன்சோல் எழுத்துரு (&amp;f)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/LauncherPage.cpp" line="123"/>
@@ -3566,7 +3566,7 @@ Reason:
         <location filename="src/launcher/ui/MainWindow.cpp" line="305"/>
         <source>&amp;View Instance Folder</source>
         <oldsource>View Instance Folder</oldsource>
-        <translation>&amp; நிகழ்வு கோப்புறையைக் காண்க</translation>
+        <translation>நிகழ்வு கோப்புறையைக் காண்க (&amp;V)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="306"/>
@@ -3577,7 +3577,7 @@ Reason:
         <location filename="src/launcher/ui/MainWindow.cpp" line="312"/>
         <source>View &amp;Central Mods Folder</source>
         <oldsource>View Central Mods Folder</oldsource>
-        <translation>பார்வை &amp; சென்ட்ரல் மோட்ச் கோப்புறை</translation>
+        <translation>பார்வை சென்ட்ரல் மோட்ச் கோப்புறை (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="313"/>
@@ -3648,69 +3648,69 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="683"/>
         <source>&amp;Kill</source>
-        <translation>&amp; கொலை</translation>
+        <translation>கொலை (&amp;K)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="664"/>
         <source>&amp;Launch</source>
-        <translation>&amp; ஏவுதல்</translation>
+        <translation>ஏவுதல் (&amp;L)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="297"/>
         <source>Add Instanc&amp;e...</source>
-        <translation>Instanc &amp; இ ஐச் சேர்க்கவும் ...</translation>
+        <translation>Instanc இ ஐச் சேர்க்கவும் ... (&amp;e)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="317"/>
         <location filename="src/launcher/ui/MainWindow.cpp" line="324"/>
         <source>F&amp;olders</source>
-        <translation>எஃப் &amp; ஓல்டர்ச்</translation>
+        <translation>கோப்புறைகள் (&amp;O)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="337"/>
         <source>Setti&amp;ngs...</source>
         <oldsource>Settings...</oldsource>
-        <translation>கணம் &amp; ngs ...</translation>
+        <translation>அமை&amp;ப்புகள்...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="354"/>
         <source>Report a &amp;Bug...</source>
-        <translation>ஒரு பிழையைப் புகாரளிக்கவும் ...</translation>
+        <translation>பிழையைப் புகாரளி (&amp;B)...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="363"/>
         <source>&amp;Matrix Space</source>
-        <translation>&amp; மேட்ரிக்ச் இடம்</translation>
+        <translation>மேட்ரிக்ச் இடம் (&amp;M)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="372"/>
         <source>&amp;Discord Guild</source>
-        <translation>&amp; டிச்கார்ட் கில்ட்</translation>
+        <translation>டிச்கார்ட் கில்ட் (&amp;D)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="381"/>
         <source>Sub&amp;reddit</source>
-        <translation>துணை &amp; ரெடிட்</translation>
+        <translation>சப்ரெட்டிட் (&amp;R)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="390"/>
         <source>&amp;About %1</source>
-        <translation>&amp; சுமார் %1</translation>
+        <translation>%1 பற்றி (&amp;A)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="399"/>
         <source>&amp;Update...</source>
-        <translation>&amp; புதுப்பித்தல் ...</translation>
+        <translation>புதுப்பித்தல் ... (&amp;U)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="409"/>
         <source>&amp;Meow</source>
-        <translation>&amp; மியாவ்</translation>
+        <translation>மியாவ் (&amp;M)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="417"/>
         <source>&amp;Manage Accounts...</source>
-        <translation>&amp; கணக்குகளை நிர்வகிக்கவும் ...</translation>
+        <translation>கணக்குகளை நிர்வகிக்கவும் ... (&amp;M)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="497"/>
@@ -3725,7 +3725,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="534"/>
         <source>&amp;Profiles</source>
-        <translation>&amp; சுயவிவரங்கள்</translation>
+        <translation>சுயவிவரங்கள் (&amp;P)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="538"/>
@@ -3735,7 +3735,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="563"/>
         <source>Close &amp;Window</source>
-        <translation>சாளரத்தை மூடு</translation>
+        <translation>சாளரத்தை மூடு (&amp;W)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="564"/>
@@ -3746,7 +3746,7 @@ Reason:
         <location filename="src/launcher/ui/MainWindow.cpp" line="571"/>
         <source>%1 &amp;Help</source>
         <oldsource>%1 He&amp;lp</oldsource>
-        <translation>%1 &amp; உதவி</translation>
+        <translation>%1 உதவி (&amp;H)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="572"/>
@@ -3757,7 +3757,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="578"/>
         <source>%1 &amp;News</source>
-        <translation>%1 &amp; செய்தி</translation>
+        <translation>%1 செய்திகள் (&amp;N)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="640"/>
@@ -3777,7 +3777,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="670"/>
         <source>Launch &amp;Offline</source>
-        <translation>துவக்க &amp; இணைப்பில்லாத</translation>
+        <translation>துவக்க இணைப்பில்லாத (&amp;O)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="685"/>
@@ -3787,7 +3787,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="690"/>
         <source>Edit Inst&amp;ance...</source>
-        <translation>INST &amp; ANCE ஐத் திருத்து ...</translation>
+        <translation>நிகழ்வைத் திரு&amp;த்து...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="692"/>
@@ -3797,27 +3797,27 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="697"/>
         <source>E&amp;dit Notes...</source>
-        <translation>மின் &amp; அது குறிப்புகள் ...</translation>
+        <translation>குறிப்புகளைத் திருத்து (&amp;D)...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="703"/>
         <source>View &amp;Mods</source>
-        <translation>பார்வை &amp; மோட்ச்</translation>
+        <translation>பார்வை மோட்ச் (&amp;M)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="709"/>
         <source>&amp;View Worlds</source>
-        <translation>&amp; உலகங்களைக் காண்க</translation>
+        <translation>உலகங்களைக் காண்க (&amp;V)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="715"/>
         <source>Manage &amp;Screenshots</source>
-        <translation>நிர்வகி &amp; திரை சாட்கள்</translation>
+        <translation>நிர்வகி திரை சாட்கள் (&amp;S)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="721"/>
         <source>&amp;Change Group...</source>
-        <translation>&amp; குழுவை மாற்றவும் ...</translation>
+        <translation>குழுவை மாற்றவும் ... (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="723"/>
@@ -3827,7 +3827,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="728"/>
         <source>Minec&amp;raft Folder</source>
-        <translation>Minec &amp; Raft கோப்புறை</translation>
+        <translation>Minecraft கோப்புறை (&amp;R)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="730"/>
@@ -3837,17 +3837,17 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="735"/>
         <source>Confi&amp;g Folder</source>
-        <translation>கான்ஃபி &amp; ஐயா கோப்புறை</translation>
+        <translation>கட்டமைப்பு கோப்புறை (&amp;G)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="744"/>
         <source>&amp;Instance Folder</source>
-        <translation>&amp; நிகழ்வு கோப்புறை</translation>
+        <translation>நிகழ்வு கோப்புறை (&amp;I)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="750"/>
         <source>E&amp;xport Instance...</source>
-        <translation>மின் &amp; எக்ச்போர்ட் நிகழ்வு ...</translation>
+        <translation>நிகழ்வை ஏற்றுமதி செய் (&amp;X)...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="752"/>
@@ -3862,7 +3862,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="766"/>
         <source>Cop&amp;y Instance...</source>
-        <translation>காப் &amp; ஒய் நிகழ்வு ...</translation>
+        <translation>நிகழ்வை நகலெடு (&amp;Y)...</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="768"/>
@@ -3882,7 +3882,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="345"/>
         <source>&amp;Undo Last Instance Deletion</source>
-        <translation>&amp; கடைசி நிகழ்வு நீக்குதலை செயல்தவிர்க்கவும்</translation>
+        <translation>கடைசி நிகழ்வு நீக்குதலை செயல்தவிர்க்கவும் (&amp;U)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="524"/>
@@ -3892,7 +3892,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="676"/>
         <source>Launch &amp;Demo</source>
-        <translation>துவக்க &amp; டெமோ</translation>
+        <translation>துவக்க டெமோ (&amp;D)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="677"/>
@@ -3948,7 +3948,7 @@ Reason:
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="757"/>
         <source>Dele&amp;te Instance</source>
-        <translation>உதாரணத்தை நீக்கு</translation>
+        <translation>நிகழ்வை நீக்கு (&amp;T)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="758"/>
@@ -4284,19 +4284,19 @@ Are you sure?</source>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="54"/>
         <source>Start Minecraft &amp;maximized?</source>
         <oldsource>Start Minecraft maximized?</oldsource>
-        <translation>Minecraft &amp; அதிகபட்சம் தொடங்கவா?</translation>
+        <translation>Minecraft அதிகபட்சம் தொடங்கவா? (&amp;m)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="63"/>
         <source>Window &amp;height:</source>
         <oldsource>Window hei&amp;ght:</oldsource>
-        <translation>சாளரம் &amp; உயரம்:</translation>
+        <translation>சாளரம் உயரம்: (&amp;h)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="73"/>
         <source>Window &amp;width:</source>
         <oldsource>W&amp;indow width:</oldsource>
-        <translation>சாளரம் &amp; அகலம்:</translation>
+        <translation>சாளரம் அகலம்: (&amp;w)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="117"/>
@@ -4307,13 +4307,13 @@ Are you sure?</source>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="123"/>
         <source>Use system installation of &amp;GLFW</source>
         <oldsource>Use system installation of GLFW</oldsource>
-        <translation>&amp; Glfw இன் கணினி நிறுவலைப் பயன்படுத்தவும்</translation>
+        <translation>Glfw இன் கணினி நிறுவலைப் பயன்படுத்தவும் (&amp;G)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="130"/>
         <source>Use system installation of &amp;OpenAL</source>
         <oldsource>Use system installation of OpenAL</oldsource>
-        <translation>&amp; Openal இன் கணினி நிறுவலைப் பயன்படுத்தவும்</translation>
+        <translation>Openal இன் கணினி நிறுவலைப் பயன்படுத்தவும் (&amp;O)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="140"/>
@@ -4359,19 +4359,19 @@ Are you sure?</source>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="185"/>
         <source>Show time spent &amp;playing instances</source>
         <oldsource>Show time spent playing instances</oldsource>
-        <translation>செலவழித்த நேரத்தைக் காட்டு மற்றும் நிகழ்வுகளை விளையாடுங்கள்</translation>
+        <translation>நிகழ்வுகளை விளையாடிய நேரத்தைக் காட்டு (&amp;P)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="192"/>
         <source>Show time spent playing across &amp;all instances</source>
         <oldsource>Show time spent playing across all instances</oldsource>
-        <translation>எல்லா நிகழ்வுகளிலும் விளையாடுவதற்கான நேரத்தைக் காட்டு</translation>
+        <translation>எல்லா நிகழ்வுகளிலும் விளையாடிய நேரத்தைக் காட்டு (&amp;A)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="199"/>
         <source>&amp;Record time spent playing instances</source>
         <oldsource>Record time spent playing instances</oldsource>
-        <translation>&amp; பதிவு நேரம் விளையாடியது</translation>
+        <translation>பதிவு நேரம் விளையாடியது (&amp;R)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="225"/>
@@ -4383,7 +4383,7 @@ Are you sure?</source>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="228"/>
         <source>&amp;Quit the launcher after game window closes</source>
         <oldsource>Quit the launcher after game window closes</oldsource>
-        <translation>விளையாட்டுச் சாளரம் முடிந்ததும் துவக்கத்தை விட்டு வெளியேறு</translation>
+        <translation>விளையாட்டு சாளரம் மூடியதும் துவக்கியை விட்டு வெளியேறு (&amp;Q)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.h" line="62"/>
@@ -4405,7 +4405,7 @@ Are you sure?</source>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.ui" line="218"/>
         <source>&amp;Close the launcher after game window opens</source>
         <oldsource>Close the launcher after game window opens</oldsource>
-        <translation>விளையாட்டு சாளரம் திறந்த பிறகு துவக்கியை மூடு</translation>
+        <translation>விளையாட்டு சாளரம் திறந்த பிறகு துவக்கியை மூடு (&amp;C)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/MinecraftPage.cpp" line="127"/>
@@ -4800,22 +4800,22 @@ Are you sure?</source>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ModPage.cpp" line="342"/>
         <source>Issues: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
-        <translation>சிக்கல்கள்: &lt;a href =%1&gt;%1 &lt;/a&gt;</translation>
+        <translation>சிக்கல்கள்: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ModPage.cpp" line="344"/>
         <source>Wiki: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
-        <translation>விக்கி: &lt;a href =%1&gt;%1 &lt;/a&gt;</translation>
+        <translation>விக்கி: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ModPage.cpp" line="346"/>
         <source>Source code: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
-        <translation>மூல குறியீடு: &lt;a href =%1&gt;%1 &lt;/a&gt;</translation>
+        <translation>மூல குறியீடு: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/ModPage.cpp" line="348"/>
         <source>Discord: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
-        <translation>முரண்பாடு: &lt;a href =%1&gt;%1 &lt;/a&gt;</translation>
+        <translation>முரண்பாடு: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -5253,22 +5253,22 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp" line="271"/>
         <source>Issues: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
-        <translation>சிக்கல்கள்: &lt;a href =%1&gt;%1 &lt;/a&gt;</translation>
+        <translation>சிக்கல்கள்: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp" line="273"/>
         <source>Wiki: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
-        <translation>விக்கி: &lt;a href =%1&gt;%1 &lt;/a&gt;</translation>
+        <translation>விக்கி: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp" line="275"/>
         <source>Source code: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
-        <translation>மூல குறியீடு: &lt;a href =%1&gt;%1 &lt;/a&gt;</translation>
+        <translation>மூல குறியீடு: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp" line="277"/>
         <source>Discord: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
-        <translation>முரண்பாடு: &lt;a href =%1&gt;%1 &lt;/a&gt;</translation>
+        <translation>முரண்பாடு: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp" line="69"/>
@@ -5312,7 +5312,7 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/tasks/MultipleOptionsTask.cpp" line="26"/>
         <source>Attempting task %1 out of %2</source>
-        <translation>%2 இல் 1 ஐ முயற்சிக்கிறது</translation>
+        <translation>%2 இல் %1 ஐ முயற்சிக்கிறது</translation>
     </message>
 </context>
 <context>
@@ -5373,12 +5373,12 @@ NOTE: Make sure you made a backup of your important instance data before updatin
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.ui" line="39"/>
         <source>&amp;Group:</source>
-        <translation>&amp; குழு:</translation>
+        <translation>குழு (&amp;G):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.ui" line="56"/>
         <source>&amp;Name:</source>
-        <translation>&amp; பெயர்:</translation>
+        <translation>பெயர் (&amp;N):</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/NewInstanceDialog.cpp" line="97"/>
@@ -5864,7 +5864,7 @@ Choose your name carefully:</source>
     <message>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="64"/>
         <source>&amp;Default</source>
-        <translation>&amp; இயல்புநிலை</translation>
+        <translation>இயல்புநிலை (&amp;D)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="74"/>
@@ -5875,19 +5875,19 @@ Choose your name carefully:</source>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="84"/>
         <source>&amp;SOCKS5</source>
         <oldsource>SOC&amp;KS5</oldsource>
-        <translation>&amp; சாக்ச் 5</translation>
+        <translation>சாக்ச் 5 (&amp;S)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="94"/>
         <source>&amp;HTTP</source>
         <oldsource>H&amp;TTP</oldsource>
-        <translation>&amp; Http</translation>
+        <translation>Http (&amp;H)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="107"/>
         <source>&amp;Address and Port</source>
         <oldsource>Address and Port</oldsource>
-        <translation>&amp; முகவரி மற்றும் துறைமுகம்</translation>
+        <translation>முகவரி மற்றும் துறைமுகம் (&amp;A)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="139"/>
@@ -5898,13 +5898,13 @@ Choose your name carefully:</source>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="148"/>
         <source>&amp;Username:</source>
         <oldsource>Username:</oldsource>
-        <translation>&amp; பயனர்பெயர்:</translation>
+        <translation>பயனர்பெயர்: (&amp;U)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="158"/>
         <source>&amp;Password:</source>
         <oldsource>Password:</oldsource>
-        <translation>&amp; கடவுச்சொல்:</translation>
+        <translation>கடவுச்சொல்: (&amp;P)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/ProxyPage.ui" line="175"/>
@@ -6139,7 +6139,7 @@ Please let us know why and how this happened.</source>
     <message>
         <location filename="src/launcher/ui/dialogs/UpdateDialog.cpp" line="157"/>
         <source>&lt;p&gt;There are no code changes between your current version and latest %1.&lt;/p&gt;</source>
-        <translation>&lt;p&gt; உங்கள் தற்போதைய பதிப்பிற்கும் அண்மைக் கால %க்கும் இடையே குறியீடு மாற்றங்கள் எதுவும் இல்லை. &lt;/p&gt;</translation>
+        <translation>&lt;p&gt;உங்கள் தற்போதைய பதிப்பிற்கும் அண்மைக் கால %1 க்கும் இடையே குறியீடு மாற்றங்கள் எதுவும் இல்லை.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/UpdateDialog.cpp" line="161"/>
@@ -6154,7 +6154,7 @@ Please let us know why and how this happened.</source>
     <message>
         <location filename="src/launcher/ui/dialogs/UpdateDialog.cpp" line="171"/>
         <source>&lt;p&gt;You can &lt;a href=&quot;%1&quot;&gt;look at the changes on github&lt;/a&gt;.&lt;/p&gt;</source>
-        <translation>&lt;p&gt; நீங்கள் &lt;a href = &quot;%1&quot;&gt; கிட்அப்பின் மாற்றங்களைப் பார்க்கவும் &lt;/a&gt;. &lt;/p&gt;</translation>
+        <translation>&lt;p&gt;நீங்கள் &lt;a href=&quot;%1&quot;&gt;கிட்அப்பின் மாற்றங்களைப் பார்க்கவும்&lt;/a&gt;.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/dialogs/AboutDialog.cpp" line="54"/>
@@ -6230,7 +6230,7 @@ Please let us know why and how this happened.</source>
     <message>
         <location filename="src/launcher/MMCTime.cpp" line="37"/>
         <source>%1d %2h %3m</source>
-        <translation>1 % டி % %</translation>
+        <translation>%1நா %2மணி %3நிமி</translation>
     </message>
     <message>
         <location filename="src/launcher/JavaCommon.cpp" line="47"/>
@@ -6265,7 +6265,7 @@ This message will be displayed until you remove this from the JVM arguments.</so
     <message>
         <location filename="src/launcher/JavaCommon.cpp" line="81"/>
         <source>&lt;br /&gt;Warnings:&lt;br /&gt;&lt;font color=&quot;orange&quot;&gt;%1&lt;/font&gt;</source>
-        <translation>&lt;br /&gt; எச்சரிக்கைகள்: &lt;br /&gt; &lt;font color = &quot;orange&quot;&gt;%1 &lt;/font&gt;</translation>
+        <translation>&lt;br /&gt;எச்சரிக்கைகள்:&lt;br /&gt;&lt;font color=&quot;orange&quot;&gt;%1&lt;/font&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/JavaCommon.cpp" line="91"/>
@@ -6517,7 +6517,7 @@ New name: %2</source>
     <message>
         <location filename="src/launcher/tasks/SequentialTask.cpp" line="21"/>
         <source>Executing task %1 out of %2</source>
-        <translation>%2 இல் 1 ஐ 1 ஐ இயக்குகிறது</translation>
+        <translation>%2 இல் %1 ஐ இயக்குகிறது</translation>
     </message>
 </context>
 <context>
@@ -6543,7 +6543,7 @@ New name: %2</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="72"/>
         <source>&amp;Name</source>
-        <translation>&amp; பெயர்</translation>
+        <translation>பெயர் (&amp;N)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="85"/>
@@ -6553,7 +6553,7 @@ New name: %2</source>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="98"/>
         <source>Reso&amp;urces</source>
-        <translation>ரெசோ &amp; உர்ச்கள்</translation>
+        <translation>ரெசோ உர்ச்கள் (&amp;u)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/ServersPage.ui" line="109"/>
@@ -6616,22 +6616,22 @@ New name: %2</source>
     <message>
         <location filename="src/launcher/ui/setupwizard/SetupWizard.cpp" line="28"/>
         <source>&amp;Next &gt;</source>
-        <translation>&amp; அடுத்து&gt;</translation>
+        <translation>அடுத்து&gt; (&amp;N)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/setupwizard/SetupWizard.cpp" line="29"/>
         <source>&lt; &amp;Back</source>
-        <translation>&lt;&amp; பின்</translation>
+        <translation>&lt;பின் (&amp;B)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/setupwizard/SetupWizard.cpp" line="30"/>
         <source>&amp;Finish</source>
-        <translation>&amp; முடிக்கவும்</translation>
+        <translation>முடிக்கவும் (&amp;F)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/setupwizard/SetupWizard.cpp" line="31"/>
         <source>&amp;Refresh</source>
-        <translation>&amp; புதுப்பிக்கவும்</translation>
+        <translation>புதுப்பிக்கவும் (&amp;R)</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/setupwizard/SetupWizard.cpp" line="32"/>
@@ -6918,9 +6918,9 @@ inheritsFrom is missing</source>
 %3 fuzzy
 %4 total</source>
         <translation>%1:
- %2 மொழிபெயர்க்கப்பட்டுள்ளது
- %3 தெளிவில்லாமல்
- மொத்தம் 4 மொத்தம்</translation>
+%2 மொழிபெயர்க்கப்பட்டுள்ளது
+%3 தெளிவில்லாமல்
+%4 மொத்தம்</translation>
     </message>
     <message>
         <location filename="src/launcher/translations/TranslationsModel.cpp" line="463"/>
@@ -7001,7 +7001,7 @@ inheritsFrom is missing</source>
     <message>
         <location filename="src/launcher/ui/dialogs/UpdateDialog.cpp" line="200"/>
         <source>&lt;p align=&quot;center&quot; &lt;span style=&quot;font-size:22pt;&quot;&gt;Failed to fetch changelog... Error: %1&lt;/span&gt;&lt;/p&gt;</source>
-        <translation>&lt;p align = &quot;நடுவண்&quot; &lt;ச்பான் பாணி = &quot;எழுத்துரு அளவு: 22pt;&quot;&gt; சேஞ்ச்லாக் பெறத் தவறிவிட்டது ... பிழை: %1 &lt;/span&gt; &lt;/p&gt;</translation>
+        <translation>&lt;p align=&quot;center&quot; &lt;span style=&quot;font-size:22pt;&quot;&gt;மாற்றப்பதிவைப் பெறுவதில் தோல்வி... பிழை: %1&lt;/span&gt;&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -7593,7 +7593,7 @@ Please add your Mojang or Minecraft account.</source>
     <message>
         <location filename="src/launcher/ui/dialogs/VersionSelectDialog.cpp" line="83"/>
         <source>&amp;Refresh</source>
-        <translation>&amp; புதுப்பிக்கவும்</translation>
+        <translation>புதுப்பிக்கவும் (&amp;R)</translation>
     </message>
 </context>
 <context>
