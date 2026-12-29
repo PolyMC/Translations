@@ -2,6 +2,14 @@
     "file_type" : "MMC-TRANSLATION-INDEX",
     "version" : 2,
     "languages" : {
+        "af" : {
+            "file" : "5d57b91857b380a22906c51d9c9058078208a338.class",
+            "sha1" : "5d57b91857b380a22906c51d9c9058078208a338",
+            "size" : 30,
+            "translated" : 0,
+            "fuzzy" : 0,
+            "untranslated" : 1414
+        },
         "ar" : {
             "file" : "9249ed8775a992b4f67fad338e4e4472b31d2d40.class",
             "sha1" : "9249ed8775a992b4f67fad338e4e4472b31d2d40",
@@ -83,12 +91,12 @@
             "untranslated" : 520
         },
         "el" : {
-            "file" : "fca9a0bc2d1bea09663ffcd862a7c9918eaa2220.class",
-            "sha1" : "fca9a0bc2d1bea09663ffcd862a7c9918eaa2220",
-            "size" : 128176,
-            "translated" : 803,
-            "fuzzy" : 136,
-            "untranslated" : 475
+            "file" : "59cd524329773dc434975ad05fca1fdbb3337e9f.class",
+            "sha1" : "59cd524329773dc434975ad05fca1fdbb3337e9f",
+            "size" : 211618,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "en_GB" : {
             "file" : "188dc702490c9a7ab3e4b5bd0409965d4a16d28f.class",
@@ -147,19 +155,19 @@
             "untranslated" : 484
         },
         "fi" : {
-            "file" : "f8f06d082c8e82610e22ca2efe63196a317381a7.class",
-            "sha1" : "f8f06d082c8e82610e22ca2efe63196a317381a7",
-            "size" : 151883,
-            "translated" : 1154,
+            "file" : "a501a220cf00dce79020084692fac30fe8501bf8.class",
+            "sha1" : "a501a220cf00dce79020084692fac30fe8501bf8",
+            "size" : 198870,
+            "translated" : 1414,
             "fuzzy" : 0,
-            "untranslated" : 260
+            "untranslated" : 0
         },
         "fr" : {
-            "file" : "5adc324f7abc5342623141710a89d6f68cfadf35.class",
-            "sha1" : "5adc324f7abc5342623141710a89d6f68cfadf35",
-            "size" : 215504,
-            "translated" : 1399,
-            "fuzzy" : 15,
+            "file" : "ea2b4de41d9eef23a5c71cc12c27f9ced925df87.class",
+            "sha1" : "ea2b4de41d9eef23a5c71cc12c27f9ced925df87",
+            "size" : 215466,
+            "translated" : 1414,
+            "fuzzy" : 0,
             "untranslated" : 0
         },
         "ga" : {
@@ -227,12 +235,12 @@
             "untranslated" : 1226
         },
         "it" : {
-            "file" : "1491403cad585f4434be7b5a384149136d180258.class",
-            "sha1" : "1491403cad585f4434be7b5a384149136d180258",
-            "size" : 193959,
-            "translated" : 1304,
-            "fuzzy" : 35,
-            "untranslated" : 75
+            "file" : "496a0f2eb5084c7c09d49048269459f2dcdf3b5b.class",
+            "sha1" : "496a0f2eb5084c7c09d49048269459f2dcdf3b5b",
+            "size" : 207354,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "ja" : {
             "file" : "39811b5f8d06880a3f6ee94ed11a020dd37a429e.class",
@@ -358,8 +366,8 @@
             "file" : "c2000151bbbc0b025ea22d4d00c64dcc86d9b9b4.class",
             "sha1" : "c2000151bbbc0b025ea22d4d00c64dcc86d9b9b4",
             "size" : 202548,
-            "translated" : 1412,
-            "fuzzy" : 2,
+            "translated" : 1414,
+            "fuzzy" : 0,
             "untranslated" : 0
         },
         "qu" : {
@@ -467,12 +475,12 @@
             "untranslated" : 35
         },
         "uz" : {
-            "file" : "624f6a6b495ba89d552f60632002c4fc007b75d5.class",
-            "sha1" : "624f6a6b495ba89d552f60632002c4fc007b75d5",
-            "size" : 30,
-            "translated" : 0,
+            "file" : "931197e24c782fffdc1d30b29813b0745abebc84.class",
+            "sha1" : "931197e24c782fffdc1d30b29813b0745abebc84",
+            "size" : 440,
+            "translated" : 1,
             "fuzzy" : 0,
-            "untranslated" : 1414
+            "untranslated" : 1413
         },
         "vi" : {
             "file" : "a706ed4a940bba87217e1d5fbc8f4d0672801501.class",
