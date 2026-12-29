@@ -348,7 +348,7 @@
         <location filename="src/launcher/minecraft/auth/AccountList.cpp" line="311"/>
         <source>Offline</source>
         <comment>Account status</comment>
-        <translation>Hors-Ligne</translation>
+        <translation>Hors ligne</translation>
     </message>
     <message>
         <source>Online</source>
@@ -524,7 +524,7 @@
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="114"/>
         <source>&amp;Refresh</source>
         <oldsource>Refresh</oldsource>
-        <translation>Actualiser</translation>
+        <translation>&amp;Actualiser</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.ui" line="117"/>
@@ -1520,7 +1520,7 @@ Veuillez réessayer.</translation>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="237"/>
         <source>Could not understand pack manifest:
 </source>
-        <translation>Impossible d&apos;interpréter le manifeste du pack :
+        <translation>Impossible de comprendre le manifeste du pack&#xa0;:
 </translation>
     </message>
     <message>
@@ -1538,9 +1538,9 @@ Veuillez réessayer.</translation>
         <source>One or more of your instances are from this same modpack%1. Do you want to create a separate instance, or update the existing one?
 
 NOTE: Make sure you made a backup of your important instance data before updating, as worlds can be corrupted and some configuration may be lost (due to pack overrides).</source>
-        <translation>Une ou plusieurs de vos instances proviennent du même Modpack%1. Voulez-vous créer une instance séparée ou mettre à jour l&apos;existante ?
+        <translation>Une ou plusieurs de vos instances proviennent du même Modpack%1. Voulez-vous créer une instance séparée ou mettre à jour l&apos;existante&#x202f;?
 
-NOTE : N&apos;oubliez pas de créer une copie des données importantes de l&apos;instance avant de mettre à jour, car les mondes peuvent être corrompus et certaines parties de la configuration peut-être perdues (à cause de l&apos;écrasement de packs).</translation>
+NOTE&#xa0;: N&apos;oubliez pas de créer une copie des données importantes de l&apos;instance avant de mettre à jour, car les mondes peuvent être corrompus et certaines parties de la configuration peuvent être perdues (à cause de l&apos;écrasement de packs).</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="76"/>
@@ -1555,7 +1555,7 @@ NOTE : N&apos;oubliez pas de créer une copie des données importantes de l&apos
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="78"/>
         <source>Cancel</source>
-        <translation type="unfinished">Annuler</translation>
+        <translation>Annuler</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="201"/>
@@ -1565,7 +1565,7 @@ NOTE : N&apos;oubliez pas de créer une copie des données importantes de l&apos
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="202"/>
         <source>We couldn&apos;t find a suitable index file for the older version. This may cause some of the files to be duplicated. Do you want to continue?</source>
-        <translation>Nous n&apos;avons pas pu trouver un fichier d&apos;indexation valide pour l&apos;ancienne version. Cela peut causer certains fichiers à être dupliqués. Voulez-vous continuer ?</translation>
+        <translation>Nous n&apos;avons pas pu trouver de fichier d&apos;index approprié pour la version plus ancienne. Cela peut causer une duplication de certains fichiers. Voulez-vous continuer&#x202f;?</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="249"/>
@@ -1587,12 +1587,12 @@ NOTE : N&apos;oubliez pas de créer une copie des données importantes de l&apos
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="284"/>
         <source>Mysterious trailing dots removed from Minecraft version while importing pack.</source>
-        <translation type="unfinished">Des informations ont été retirés de la version de Minecraft lors de l&apos;importation du pack.</translation>
+        <translation>De mystérieux points finaux ont été retirés de la version de Minecraft lors de l&apos;importation du pack.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="296"/>
         <source>Could not map recommended Forge version for Minecraft %1</source>
-        <translation type="unfinished">Impossible de mapper la version recommandée de Forge pour Minecraft %1</translation>
+        <translation>Impossible de mapper la version recommandée de Forge pour Minecraft %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="340"/>
@@ -1609,7 +1609,7 @@ NOTE : N&apos;oubliez pas de créer une copie des données importantes de l&apos
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="389"/>
         <source>The following mods were blocked on third party launchers.&lt;br/&gt;You will need to manually download them and add them to the modpack</source>
-        <translation>Les mods suivant sont bloqués sur les lanceurs tiers.&lt;br/&gt; Vous devrez les télécharger manuellement et les ajouter au Modpack</translation>
+        <translation>Les mods suivants sont bloqués sur les lanceurs tiers.&lt;br/&gt; Vous devrez les télécharger manuellement et les ajouter au modpack</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="409"/>
@@ -1624,7 +1624,7 @@ NOTE : N&apos;oubliez pas de créer une copie des données importantes de l&apos
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="434"/>
         <source>Nesting modpacks in modpacks is not implemented, nothing was downloaded: %1</source>
-        <translation type="unfinished">L&apos;imbrication des packs de mods n&apos;est pas implémentée. Rien n&apos;a été téléchargé&#xa0;: %1</translation>
+        <translation>L&apos;imbrication des packs de mods n&apos;est pas implémentée. Rien n&apos;a été téléchargé&#xa0;: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="439"/>
@@ -1634,7 +1634,7 @@ NOTE : N&apos;oubliez pas de créer une copie des données importantes de l&apos
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="455"/>
         <source>Downloading mods...</source>
-        <translation>Téléchargement de mods...</translation>
+        <translation>Téléchargement des mods...</translation>
     </message>
 </context>
 <context>
@@ -1754,7 +1754,7 @@ NOTE : N&apos;oubliez pas de créer une copie des données importantes de l&apos
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.cpp" line="64"/>
         <source>Sort by Total Downloads</source>
         <oldsource>Sort by total downloads</oldsource>
-        <translation>Trier par téléchargements</translation>
+        <translation>Trier par téléchargements totaux</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/flame/FlamePage.cpp" line="162"/>
@@ -2061,7 +2061,7 @@ NOTE : N&apos;oubliez pas de créer une copie des données importantes de l&apos
     <message>
         <location filename="src/launcher/ui/widgets/InstanceCardWidget.ui" line="27"/>
         <source>&amp;Name:</source>
-        <translation>%Nom :</translation>
+        <translation>&amp;Nom&#xa0;:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/widgets/InstanceCardWidget.ui" line="40"/>
@@ -2115,7 +2115,7 @@ NOTE : N&apos;oubliez pas de créer une copie des données importantes de l&apos
         <location filename="src/launcher/InstanceImportTask.cpp" line="84"/>
         <source>Downloading modpack:
 %1</source>
-        <translation>Téléchargement du modpack:
+        <translation>Téléchargement du pack de mods&#xa0;:
 %1</translation>
     </message>
     <message>
@@ -2126,7 +2126,7 @@ NOTE : N&apos;oubliez pas de créer une copie des données importantes de l&apos
     <message>
         <location filename="src/launcher/InstanceImportTask.cpp" line="130"/>
         <source>Extracting modpack</source>
-        <translation>Extraction du modpack</translation>
+        <translation>Extraction du pack de mods</translation>
     </message>
     <message>
         <location filename="src/launcher/InstanceImportTask.cpp" line="138"/>
@@ -2460,12 +2460,12 @@ Procéder avec prudence!</translation>
     <message>
         <location filename="src/launcher/ui/pages/instance/InstanceSettingsPage.ui" line="481"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Activer le mode de jeu de Feral Interactive, pour potentiellement améliorer les performances de jeu.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Activer GameMode de Feral Interactive, pour potentiellement améliorer les performances de jeu.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/InstanceSettingsPage.ui" line="484"/>
         <source>Enable Feral GameMode</source>
-        <translation>Activer le Mode de jeu de Feral</translation>
+        <translation>Activer GameMode de Feral</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/InstanceSettingsPage.ui" line="491"/>
@@ -2864,7 +2864,7 @@ Veuillez sélectionner l&apos;une des options suivantes ou rechercher un fichier
         <location filename="src/launcher/LaunchController.cpp" line="96"/>
         <source>In order to play Minecraft, you must have at least one Microsoft or Mojang account logged in. Mojang accounts can only be used offline. Would you like to open the account manager to add an account now?</source>
         <oldsource>In order to play Minecraft, you must have at least one Mojang or Microsoft account logged in. Would you like to open the account manager to add an account now?</oldsource>
-        <translation>Afin de jouer à Minecraft, vous devez avoir au moins un compte Microsoft ou Mojang connecté à PolyMC. Les comptes Mojang peuvent être utilsés uniquement hors-ligne.  Voulez-vous ouvrir le gestionnaire de comptes pour ajouter un compte maintenant&#x202f;?</translation>
+        <translation>Afin de jouer à Minecraft, vous devez avoir au moins un compte Microsoft ou Mojang connecté à PolyMC. Les comptes Mojang peuvent être utilisés uniquement hors ligne. Voulez-vous ouvrir le gestionnaire de comptes pour ajouter un compte maintenant&#x202f;?</translation>
     </message>
     <message>
         <location filename="src/launcher/LaunchController.cpp" line="120"/>
@@ -3519,7 +3519,7 @@ Il est recommandé d&apos;accorder à PolyMC un accès à ce répertoire via Fla
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="224"/>
         <source>Error</source>
-        <translation type="unfinished">Erreur</translation>
+        <translation>Erreur</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="229"/>
@@ -4126,7 +4126,7 @@ Raison :
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="538"/>
         <source>&amp;Help</source>
-        <translation>%Aide</translation>
+        <translation>&amp;Aide</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="563"/>
@@ -4173,7 +4173,7 @@ Raison :
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="670"/>
         <source>Launch &amp;Offline</source>
-        <translation>Lancer en m&amp;ode Hors-ligne</translation>
+        <translation>Lancer en m&amp;ode hors ligne</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/MainWindow.cpp" line="676"/>
@@ -4879,7 +4879,7 @@ Voulez-vous continuer ?</translation>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MinecraftProfileStep.cpp" line="86"/>
         <source>Minecraft Java profile response could not be parsed</source>
-        <translation>La réponse du profil Java Minecraft n&apos;a pas pu être analysée</translation>
+        <translation>La réponse du profil Minecraft Java n&apos;a pas pu être analysée</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/auth/steps/MinecraftProfileStep.cpp" line="98"/>
@@ -5639,9 +5639,9 @@ Veuillez mettre à jour %1 !</translation>
         <source>One or more of your instances are from this same modpack%1. Do you want to create a separate instance, or update the existing one?
 
 NOTE: Make sure you made a backup of your important instance data before updating, as worlds can be corrupted and some configuration may be lost (due to pack overrides).</source>
-        <translation>Un ou plusieurs de vos instances viennent de ce même pack de mods%1. Voulez-vous créer une instance séparée, ou mettre à jour celle qui existe déjà?
+        <translation>Une ou plusieurs de vos instances proviennent du même modpack%1. Voulez-vous créer une instance séparée ou mettre à jour l&apos;existante&#x202f;?
 
-NOTE: Soyez sûr que vous avez fait une backup (fichier de récupération) de vos données d&apos;instances importantes avant la mise à jour, si vous ne l&apos;avez pas fait, vos mondes peuvent être corrompues et votre configuration peut être perdue (à cause de la redéfinition des packs).</translation>
+NOTE&#xa0;: N&apos;oubliez pas de créer une copie des données importantes de l&apos;instance avant de mettre à jour, car les mondes peuvent être corrompus et certaines parties de la configuration peuvent être perdues (à cause de l&apos;écrasement de packs).</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="59"/>
@@ -5656,7 +5656,7 @@ NOTE: Soyez sûr que vous avez fait une backup (fichier de récupération) de vo
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="61"/>
         <source>Cancel</source>
-        <translation type="unfinished">Annuler</translation>
+        <translation>Annuler</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="141"/>
@@ -5666,13 +5666,13 @@ NOTE: Soyez sûr que vous avez fait une backup (fichier de récupération) de vo
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="142"/>
         <source>We couldn&apos;t find a suitable index file for the older version. This may cause some of the files to be duplicated. Do you want to continue?</source>
-        <translation>Nous n&apos;avons pas pu trouver de fichier d&apos;index approprié pour la version plus ancienne. Cela peut causer une duplication de certains fichiers. Voulez-vous continuer?</translation>
+        <translation>Nous n&apos;avons pas pu trouver de fichier d&apos;index approprié pour la version plus ancienne. Cela peut causer une duplication de certains fichiers. Voulez-vous continuer&#x202f;?</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="186"/>
         <source>Could not rename the overrides folder:
 </source>
-        <translation>Impossible de renommer le fichier de redéfinitions&#xa0;:
+        <translation>Impossible de renommer le dossier d&apos;écrasement&#xa0;:
 </translation>
     </message>
     <message>
@@ -5690,12 +5690,12 @@ NOTE: Soyez sûr que vous avez fait une backup (fichier de récupération) de vo
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="261"/>
         <source>Downloading mods...</source>
-        <translation type="unfinished">Téléchargement des mods...</translation>
+        <translation>Téléchargement des mods...</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="319"/>
         <source>Optional mod detected!</source>
-        <translation type="unfinished">Mod optionnel détecté&#x202f;!</translation>
+        <translation>Mod optionnel détecté&#x202f;!</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="320"/>
@@ -5705,13 +5705,13 @@ NOTE: Soyez sûr que vous avez fait une backup (fichier de récupération) de vo
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="363"/>
         <source>Download URL for %1 is not a correctly formatted URL</source>
-        <translation type="unfinished">L&apos;URL de téléchargement de %1 n&apos;est pas une URL correctement formaté</translation>
+        <translation>L&apos;URL de téléchargement de %1 n&apos;est pas une URL correctement formatée</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="392"/>
         <source>Could not understand pack index:
 </source>
-        <translation type="unfinished">Impossible de comprendre l&apos;index du pack :
+        <translation>Impossible de comprendre l&apos;index du pack&#xa0;:
 </translation>
     </message>
 </context>
@@ -5852,7 +5852,7 @@ NOTE: Soyez sûr que vous avez fait une backup (fichier de récupération) de vo
     <message>
         <location filename="src/launcher/tasks/MultipleOptionsTask.cpp" line="15"/>
         <source>All attempts have failed!</source>
-        <translation>Toutes les tentatives ont échouées!</translation>
+        <translation>Toutes les tentatives ont échoué&#x202f;!</translation>
     </message>
     <message>
         <location filename="src/launcher/tasks/MultipleOptionsTask.cpp" line="26"/>
@@ -5887,12 +5887,12 @@ NOTE: Soyez sûr que vous avez fait une backup (fichier de récupération) de vo
     <message>
         <location filename="src/launcher/net/NetJob.cpp" line="101"/>
         <source>Failed to abort all tasks in the NetJob!</source>
-        <translation>Echec de l&apos;interruption de toutes les tâches dans le NetJob!</translation>
+        <translation>Échec de l&apos;interruption de toutes les tâches dans le NetJob&#x202f;!</translation>
     </message>
     <message>
         <location filename="src/launcher/net/NetJob.cpp" line="127"/>
         <source>Executing %1 task(s) (%2 out of %3 are done)</source>
-        <translation type="unfinished">Exécution de %1 tâche(s) (%2 sur %3 ont été faites)</translation>
+        <translation>Exécution de %1 tâche(s) (%2 sur %3 ont été faites)</translation>
     </message>
 </context>
 <context>
@@ -6910,7 +6910,7 @@ Nouveau nom: %2</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.cpp" line="444"/>
         <source>Name</source>
-        <translation type="unfinished">Nom</translation>
+        <translation>Nom</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourceFolderModel.cpp" line="446"/>
@@ -6957,7 +6957,7 @@ Nouveau nom: %2</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="109"/>
         <source>Name</source>
-        <translation type="unfinished">Nom</translation>
+        <translation>Nom</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="111"/>
@@ -6967,7 +6967,7 @@ Nouveau nom: %2</translation>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="113"/>
         <source>Last changed</source>
-        <translation type="unfinished">Dernière modification</translation>
+        <translation>Dernière modification</translation>
     </message>
     <message>
         <location filename="src/launcher/minecraft/mod/ResourcePackFolderModel.cpp" line="121"/>
@@ -7118,7 +7118,7 @@ Nouveau nom: %2</translation>
     <message>
         <location filename="src/launcher/tasks/SequentialTask.cpp" line="10"/>
         <source>One of the tasks failed!</source>
-        <translation>Une des tâches a échouée!</translation>
+        <translation>Une des tâches a échoué&#x202f;!</translation>
     </message>
     <message>
         <location filename="src/launcher/tasks/SequentialTask.cpp" line="21"/>
@@ -7369,7 +7369,7 @@ Nouveau nom: %2</translation>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="69"/>
         <source>Unable to open supplied modpack zip file.</source>
-        <translation>Impossible d&apos;ouvrir le fichier zip du modpack fourni.</translation>
+        <translation>Impossible d&apos;ouvrir le fichier zip du pack de mods fourni.</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/technic/SingleZipPackInstallTask.cpp" line="97"/>
@@ -7658,7 +7658,7 @@ inheritsFrom est manquant</translation>
     <message>
         <location filename="src/launcher/minecraft/VanillaInstanceCreationTask.cpp" line="16"/>
         <source>Creating instance from version %1</source>
-        <translation type="unfinished">Création d&apos;une instance à partir de la version %1</translation>
+        <translation>Création d&apos;une instance à partir de la version %1</translation>
     </message>
 </context>
 <context>
@@ -7800,7 +7800,7 @@ Veuillez passer à l&apos;une des versions Java suivantes pour cette instance :<
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="60"/>
         <source>Filter:</source>
-        <translation>Trier&#xa0;:</translation>
+        <translation>Filtre&#xa0;:</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/instance/VersionPage.ui" line="82"/>
