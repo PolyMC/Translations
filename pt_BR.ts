@@ -21,7 +21,7 @@
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="45"/>
         <source>Paste Service &amp;Type</source>
         <oldsource>Paste Service Type</oldsource>
-        <translation type="unfinished">&amp;Tipo de Serviço para Textos</translation>
+        <translation>&amp;Tipo de Serviço para Textos</translation>
     </message>
     <message>
         <source>Base URL</source>
@@ -62,7 +62,7 @@
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="182"/>
         <source>Enter a custom client ID for Microsoft Authentication here. </source>
-        <translation type="unfinished">Insira um ID customizado de cliente para a autenticação via Microsoft aqui. </translation>
+        <translation>Insira um ID customizado de cliente para a autenticação via Microsoft aqui. </translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="260"/>
