@@ -491,7 +491,8 @@
         <location filename="src/launcher/ui/pages/global/AccountListPage.cpp" line="66"/>
         <source>Welcome!
 If you&apos;re new here, you can click the &quot;Add&quot; button to add your Mojang or Minecraft account.</source>
-        <translation type="unfinished"></translation>
+        <translation>Salom!
+agar sen buyerda yangi bolsang, sen “Qoshish” tugmasini bossang ozingni Mojang yoki Minecraft akkauntingni qoshib olasan.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.cpp" line="117"/>
