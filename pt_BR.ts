@@ -2829,7 +2829,7 @@ Por favor, selecione um dos seguintes ou busque um executável do Java no seu si
     <message>
         <location filename="src/launcher/ui/widgets/LanguageSelectionWidget.cpp" line="55"/>
         <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
-        <translation>A localização do PolyMC é um esforço colaborativo.&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Deseja ajudar a traduzir?&lt;/a&gt;</translation>
+        <translation>Não vê a sua língua ou a qualidade dela é ruim?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Ajude-nos com as traduções!&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
