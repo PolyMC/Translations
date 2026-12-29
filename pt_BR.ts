@@ -51,7 +51,7 @@
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="162"/>
         <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
-        <translation>Nota: provavelmente não tem de mudar isto se a autenticação via Microsoft já funciona.</translation>
+        <translation>Nota: você provavelmente não precisa mudar isso se a autenticação via Microsoft já está funcionando.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/APIPage.ui" line="175"/>
