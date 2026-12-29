@@ -474,14 +474,6 @@
             "fuzzy" : 96,
             "untranslated" : 1067
         },
-        "tok" : {
-            "file" : "e50ecba322080f729b9db6351561284797466ac8.class",
-            "sha1" : "e50ecba322080f729b9db6351561284797466ac8",
-            "size" : 3244,
-            "translated" : 23,
-            "fuzzy" : 0,
-            "untranslated" : 1364
-        },
         "tr" : {
             "file" : "fa94d6cf0e9d976a373cb8c0022d22b5c90fa3ea.class",
             "sha1" : "fa94d6cf0e9d976a373cb8c0022d22b5c90fa3ea",
