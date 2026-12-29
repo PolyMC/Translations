@@ -19,28 +19,28 @@
             "untranslated" : 0
         },
         "az" : {
-            "file" : "0c1741d5a3697e666ba7f7ded5096d0b672cb272.class",
-            "sha1" : "0c1741d5a3697e666ba7f7ded5096d0b672cb272",
-            "size" : 196796,
-            "translated" : 1412,
+            "file" : "9035debd51cbb951e5835bd8f3bf3408fc4b42d5.class",
+            "sha1" : "9035debd51cbb951e5835bd8f3bf3408fc4b42d5",
+            "size" : 197645,
+            "translated" : 1414,
             "fuzzy" : 0,
-            "untranslated" : 2
+            "untranslated" : 0
         },
         "be" : {
-            "file" : "26b760bd7ac4952a74e95005d5cc119ae922d6c7.class",
-            "sha1" : "26b760bd7ac4952a74e95005d5cc119ae922d6c7",
-            "size" : 8856,
-            "translated" : 70,
-            "fuzzy" : 3,
-            "untranslated" : 1341
+            "file" : "0f2f22b3d58d73cd5bb427835a00f3207c279714.class",
+            "sha1" : "0f2f22b3d58d73cd5bb427835a00f3207c279714",
+            "size" : 199204,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "bg" : {
-            "file" : "7a2f3eb588b82600f8bbabad7cd2c6dcda39c607.class",
-            "sha1" : "7a2f3eb588b82600f8bbabad7cd2c6dcda39c607",
-            "size" : 43213,
-            "translated" : 293,
-            "fuzzy" : 130,
-            "untranslated" : 991
+            "file" : "9cbc3ea41e2238fb2a16108d1a6c95950edd18fc.class",
+            "sha1" : "9cbc3ea41e2238fb2a16108d1a6c95950edd18fc",
+            "size" : 207368,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "ca" : {
             "file" : "bb873fc22e7620cd6ba0cbbc58276126e5fe4901.class",
@@ -59,12 +59,12 @@
             "untranslated" : 0
         },
         "cy" : {
-            "file" : "a0f221e1e7525720ab8f874178d12f6cae12dde7.class",
-            "sha1" : "a0f221e1e7525720ab8f874178d12f6cae12dde7",
-            "size" : 17536,
-            "translated" : 89,
-            "fuzzy" : 67,
-            "untranslated" : 1258
+            "file" : "252e7d47e12e364c59c790c62ebdd8ec735122dc.class",
+            "sha1" : "252e7d47e12e364c59c790c62ebdd8ec735122dc",
+            "size" : 200626,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "da" : {
             "file" : "236b9d5b8f6af1a0f9d8f8a4256400d879b367e6.class",
@@ -179,12 +179,12 @@
             "untranslated" : 0
         },
         "ga" : {
-            "file" : "847b66e749f1b72709f95542bc4c346a9a158c8b.class",
-            "sha1" : "847b66e749f1b72709f95542bc4c346a9a158c8b",
-            "size" : 206975,
-            "translated" : 1413,
+            "file" : "5569936e75d2558bf1730db4a1590356aad3ed10.class",
+            "sha1" : "5569936e75d2558bf1730db4a1590356aad3ed10",
+            "size" : 207226,
+            "translated" : 1414,
             "fuzzy" : 0,
-            "untranslated" : 1
+            "untranslated" : 0
         },
         "gl" : {
             "file" : "3b54621e7c4fab96fd9ca468d8dc1661cd0e04e1.class",
@@ -203,12 +203,12 @@
             "untranslated" : 0
         },
         "hr" : {
-            "file" : "690b953afae2108261ddc5926908baebf9395acd.class",
-            "sha1" : "690b953afae2108261ddc5926908baebf9395acd",
-            "size" : 11182,
-            "translated" : 58,
-            "fuzzy" : 2,
-            "untranslated" : 1354
+            "file" : "4bf0f74d49abc24a7c2327276d3072e2f3e41579.class",
+            "sha1" : "4bf0f74d49abc24a7c2327276d3072e2f3e41579",
+            "size" : 199128,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "hu" : {
             "file" : "f1b923b88d58087410dc50e36e9bae17a4351aeb.class",
@@ -219,12 +219,12 @@
             "untranslated" : 5
         },
         "hy" : {
-            "file" : "f1beb51bc1cd7fefdb8010a3ee8c0c0ac0638a26.class",
-            "sha1" : "f1beb51bc1cd7fefdb8010a3ee8c0c0ac0638a26",
-            "size" : 7525,
-            "translated" : 85,
-            "fuzzy" : 31,
-            "untranslated" : 1298
+            "file" : "30c4cb4d42a380ca6ccf617b650b369e9e9edd3e.class",
+            "sha1" : "30c4cb4d42a380ca6ccf617b650b369e9e9edd3e",
+            "size" : 200934,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "id" : {
             "file" : "939a5fc17eb6604e3aa08333be070cfab3c557da.class",
