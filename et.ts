@@ -1596,7 +1596,7 @@ MÄRKUS: Enne värskendamist veendu, et oled olulistest eksemplariandmetest varu
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="434"/>
         <source>Nesting modpacks in modpacks is not implemented, nothing was downloaded: %1</source>
-        <translation>Modipakettide pesastamine modipakenditesse pole rakendatud, midagi ei laaditud alla: %1</translation>
+        <translation>Modipakettide pesastamine modipakettidesse pole rakendatud, midagi ei laaditud alla: %1</translation>
     </message>
     <message>
         <location filename="src/launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="439"/>
