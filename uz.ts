@@ -503,7 +503,7 @@ agar sen buyerda yangi bolsang, sen “Qoshish” tugmasini bossang ozingni Moja
         <location filename="src/launcher/ui/pages/global/AccountListPage.cpp" line="148"/>
         <location filename="src/launcher/ui/pages/global/AccountListPage.cpp" line="177"/>
         <source>Please enter your Mojang account email and password to add your account.</source>
-        <translation type="unfinished"></translation>
+        <translation>Iltimos, akkauntingizni qo‘shish uchun Mojang akkauntingizning email manzili va parolini kiriting.</translation>
     </message>
     <message>
         <location filename="src/launcher/ui/pages/global/AccountListPage.cpp" line="165"/>
