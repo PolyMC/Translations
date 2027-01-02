@@ -107,12 +107,12 @@
             "untranslated" : 0
         },
         "en@pirate" : {
-            "file" : "5e54a613c30b669b95a5afa06ee9850c555f4983.class",
-            "sha1" : "5e54a613c30b669b95a5afa06ee9850c555f4983",
-            "size" : 37,
-            "translated" : 0,
+            "file" : "49ac7b2df50fe565523c88d02354082a54e92405.class",
+            "sha1" : "49ac7b2df50fe565523c88d02354082a54e92405",
+            "size" : 192142,
+            "translated" : 1414,
             "fuzzy" : 0,
-            "untranslated" : 1414
+            "untranslated" : 0
         },
         "en_GB" : {
             "file" : "8894a4f80eb2d84cfdf4d5e7174ab771f2bc180e.class",
@@ -243,12 +243,12 @@
             "untranslated" : 0
         },
         "is" : {
-            "file" : "95beeb04689e2d8a4c0c24c9feafe51a2010ac26.class",
-            "sha1" : "95beeb04689e2d8a4c0c24c9feafe51a2010ac26",
-            "size" : 14873,
-            "translated" : 135,
-            "fuzzy" : 53,
-            "untranslated" : 1226
+            "file" : "ae5dc3059c4bc90c2e817eb54aab9421d7fca816.class",
+            "sha1" : "ae5dc3059c4bc90c2e817eb54aab9421d7fca816",
+            "size" : 192859,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "it" : {
             "file" : "496a0f2eb5084c7c09d49048269459f2dcdf3b5b.class",
@@ -435,12 +435,12 @@
             "untranslated" : 0
         },
         "sl" : {
-            "file" : "66a137c2eb5512bd8ed2567c71df126484d25b77.class",
-            "sha1" : "66a137c2eb5512bd8ed2567c71df126484d25b77",
-            "size" : 24008,
-            "translated" : 113,
-            "fuzzy" : 92,
-            "untranslated" : 1209
+            "file" : "d61fa65b29264a91855632b4bf05eea5bb9fb07f.class",
+            "sha1" : "d61fa65b29264a91855632b4bf05eea5bb9fb07f",
+            "size" : 197473,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "sq" : {
             "file" : "5f681d7fd8e6732513f83481dbf82ca60b8c8800.class",
@@ -475,12 +475,12 @@
             "untranslated" : 0
         },
         "th" : {
-            "file" : "dfbc56d0dd8072ef78c85a69cc4f9d225c8955f5.class",
-            "sha1" : "dfbc56d0dd8072ef78c85a69cc4f9d225c8955f5",
-            "size" : 36866,
-            "translated" : 251,
-            "fuzzy" : 96,
-            "untranslated" : 1067
+            "file" : "0d2e1c1ef649007f9c7808a3dc333ead7639fe20.class",
+            "sha1" : "0d2e1c1ef649007f9c7808a3dc333ead7639fe20",
+            "size" : 188717,
+            "translated" : 1414,
+            "fuzzy" : 0,
+            "untranslated" : 0
         },
         "tr" : {
             "file" : "fa94d6cf0e9d976a373cb8c0022d22b5c90fa3ea.class",
@@ -499,12 +499,12 @@
             "untranslated" : 0
         },
         "uz" : {
-            "file" : "1aa1342893f179fb3ad6cf5b75e95f133ab01574.class",
-            "sha1" : "1aa1342893f179fb3ad6cf5b75e95f133ab01574",
-            "size" : 752,
-            "translated" : 2,
+            "file" : "a31111345e9345c3a118caff76aa4b9b3910a7c8.class",
+            "sha1" : "a31111345e9345c3a118caff76aa4b9b3910a7c8",
+            "size" : 207715,
+            "translated" : 1414,
             "fuzzy" : 0,
-            "untranslated" : 1412
+            "untranslated" : 0
         },
         "vi" : {
             "file" : "a706ed4a940bba87217e1d5fbc8f4d0672801501.class",
